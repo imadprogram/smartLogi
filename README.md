@@ -125,3 +125,8 @@ Most protected endpoints require a JWT Bearer token.
 ## Environment Security
 
 Never commit `.env` or expose API keys, database passwords, or JWT secrets.
+
+## Documentation
+
+- [Entity Relationship Diagram (ERD)](docs/ER_DIAGRAM.md)
+- [System Architecture Diagram](docs/ARCHITECTURE.md)

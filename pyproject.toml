@@ -1,7 +1,7 @@
 [project]
 name = "smartlogi"
 version = "0.1.0"
-description = "Add your description here"
+description = "Smart Delivery Management System with FastAPI, PostgreSQL, and Gemini AI"
 readme = "README.md"
 authors = [
     { name = "imadprogram", email = "kimad7141@gmail.com" }
